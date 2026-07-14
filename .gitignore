@@ -1,0 +1,39 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+vectorstore/
+*.parquet
+*.bin
+*.pkl
+
+# Reports
+reports/
+
+# Notebooks
+notebooks/.ipynb_checkpoints/
+venv/
+data/jobs/
+data/resumes/Resume/Resume.csv

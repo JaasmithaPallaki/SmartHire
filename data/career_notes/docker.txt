@@ -1,0 +1,73 @@
+Docker
+Find the interactive version of this
+roadmap and more roadmaps at
+roadmap.sh
+Introduction
+What are Containers?
+Why do we need Containers?
+Bare Metal vs VMs vs Containers
+Continue learning with following roadmaps
+Kubernetes Roadmap
+DevOps Roadmap
+Roadmap was made in partnership
+with Sid Palas. Checkout his free
+course covering Docker in Depth
+Docker Beginner to Pro
+Kubernetes Roadmap
+DevOps Roadmap
+Backend Roadmap
+Docker and OCI
+Package Managers
+Users / Groups Permissions
+Shell Commands
+Shell Scripting
+Linux Fundamentals
+Programming Languages
+Application Architecture
+Web Development
+Underlying Technologies
+Namespaces
+cgroups
+Union Filesystems
+Just get the basic idea of these
+Installation / Setup
+Docker Desktop (Win/Mac/Linux)
+Docker Engine ( Linux )
+Basics of Docker
+Data Persistence
+Ephemeral Container Filesystem
+Volume Mounts
+Bind Mounts
+Using 3rd Party Container Images
+Databases
+Command Line Utilities
+Building Container Images
+Dockerfiles
+Efficient Layer Caching
+Image Size and Security
+Container Registries
+Dockerhub
+Image Tagging Best Practices
+Others (ghcr, ecr, gcr, acr, etc)
+Running Containers
+docker run
+docker compose
+Runtime Configuration Options
+Container Security
+Runtime Security
+Image Security
+Docker CLI
+Images
+Containers
+Volumes
+Networks
+Developer Experience
+Hot Reloading
+Debuggers
+Tests
+Continuous Integration
+Deploying Containers
+PaaS Options
+Kubernetes
+Nomad
+Docker Swarm

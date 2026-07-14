@@ -1,0 +1,34 @@
+John Smith
+Email: john.smith@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johnsmith
+
+PROFESSIONAL SUMMARY
+Data Scientist with 5 years of experience in machine learning, statistical analysis, and building predictive models. Proficient in Python, SQL, and cloud platforms. Passionate about deriving actionable insights from complex datasets.
+
+SKILLS
+- Languages: Python, SQL, R, Java
+- ML/DL: TensorFlow, PyTorch, scikit-learn, XGBoost
+- Cloud: AWS (SageMaker, S3, Lambda), GCP
+- Tools: Docker, Git, Jupyter, Tableau, Airflow
+- Databases: PostgreSQL, MongoDB, BigQuery
+
+EXPERIENCE
+
+Senior Data Analyst | TechCorp Inc. | Jan 2022 - Present
+- Built ML models to predict customer churn, reducing churn by 15%
+- Developed ETL pipelines processing 10M+ records daily using Python and Airflow
+- Created interactive dashboards in Tableau for executive reporting
+- Collaborated with engineering team to deploy models to production via AWS SageMaker
+
+Data Analyst | DataWise Solutions | Jun 2019 - Dec 2021
+- Analyzed customer behavior patterns using Python and SQL
+- Designed A/B testing frameworks that improved conversion by 12%
+- Automated weekly reporting, saving 20 hours per month
+
+EDUCATION
+M.S. in Data Science | University of California | 2019
+B.S. in Computer Science | State University | 2017
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty
+- Google Data Analytics Professional Certificate

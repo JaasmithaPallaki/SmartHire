@@ -1,0 +1,179 @@
+Git and GitHub
+Find the detailed version of this roadmap
+along with other similar roadmaps
+roadmap.sh
+Learn the Basics
+What is Version Control?
+Why use Version Control?
+Git vs Other VCS
+Installing Git Locally
+What is a Repository
+git init
+git config
+Local vs Global Config
+Repository Initialization
+Intro and Git Commands
+Working Directory
+Staging Area
+Committing Changes
+.gitignore
+Viewing Commit History
+Branching Basics
+Creating Branch
+Renaming Branch
+Deleting Branch
+Checkout Branch
+Merging Basics
+Basic Collaboration
+GitHub Essentials
+Creating Account
+GitHub Interface
+Setting up Profile
+Creating Repositories
+Profile Readme
+Private vs Public
+Git Remotes
+Managing Remotes
+Pushing / Pulling Changes
+Fetch without Merge
+Collaboration on GitHub
+Forking vs Cloning
+Issues
+Cloning Repositories
+Pull Requests
+PR from a Fork
+Collaborators
+Creating PR
+Labelling Issues / PRs
+Saved Replies
+Mentions
+Reactions
+Commenting
+Merge Strategies
+Fast-Forward vs Non-FF
+Handling Conflicts
+Rebase
+Squash
+Cherry Picking Commits
+Best Practices
+Commit Messages
+Branch Naming
+PR Guidelines
+Code Reviews
+Contribution Guidelines
+Documentation
+Markdown
+Project Readme
+GitHub Wikis
+Clean Git History
+Working in a Team
+GitHub Organizations
+Collaborators / Members
+Teams within Organization
+GitHub Projects
+Project Planning
+Kanban Boards
+Roadmaps
+Automations
+GitHub Discussions
+Intermediate Git Topics
+Git Stash Basics
+History
+Linear vs Non-Linear
+HEAD
+Detached HEAD
+git log options
+Undoing Changes
+git revert
+git reset
+--soft
+--hard
+--mixed
+Viewing Diffs
+Between Commits
+Between Branches
+Staged Changes
+Unstaged Changes
+Rewriting History
+git commit --amend
+git rebase
+git filter-branch
+git push --force
+Tagging
+Managing Tags
+Pushing Tags
+Checkout Tags
+GitHub Releases
+Git hooks
+What and Why?
+Client vs Server Hooks
+commit-msg
+post-checkout
+post-update
+pre-commit
+pre-push
+Common Hooks
+Submodules
+Adding / Updating
+What and Why use?
+GitHub Workflow
+GitHub CLI
+Installation and Setup
+Repository management
+Issue Management
+Pull Requests
+GitHub Actions
+YAML Syntax
+Workflow Triggers
+Scheduled Worfklows
+Workflow Runners
+Workflow Context
+Secrets and Env Vars
+Caching Dependencies
+Storing Artifacts
+Workflow Status
+Marketplace Actions
+Usecases
+What are these?
+Use in Automation
+Git Patch
+Advanced Git Topics
+Git Reflog
+Git Bisect
+Git Worktree
+Git Attributes
+Git LFS
+GitHub Developer Tools
+GitHub API
+REST API
+GraphQL API
+Creating Apps
+GitHub Apps
+OAuth Apps
+Webhooks
+More GitHub Features
+GitHub Sponsors
+GitHub Pages
+GitHub Gists
+GitHub Packages
+Deploying Static Websites
+Custom Domains
+Static Site Generators
+GitHub Codespaces
+GitHub Education
+Student Developer Pack
+GitHub Classroom
+Campus Program
+GitHub Marketplace
+GitHub Security
+GitHub Models
+GitHub Copilot
+Continue learning with following roadmaps
+Frontend
+Backend
+DevOps
+Full-stack
+If you are a beginner, we'd recommend
+you to visit the beginner friendly version.
+Visit the Beginner Version
+CITATION files

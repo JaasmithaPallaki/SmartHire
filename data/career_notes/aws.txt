@@ -1,0 +1,38 @@
+AWS Cloud Career Guide
+
+AWS (Amazon Web Services) is the leading cloud platform, offering over 200 services. A career in AWS requires understanding core cloud concepts and services.
+
+Core AWS Services to Learn
+- Compute: EC2, Lambda, ECS, EKS, Fargate
+- Storage: S3, EBS, EFS, Glacier
+- Database: RDS, DynamoDB, Aurora, Redshift
+- Networking: VPC, CloudFront, Route 53, ELB
+- Security: IAM, KMS, Shield, WAF
+- Analytics: Athena, EMR, Kinesis, QuickSight
+- Machine Learning: SageMaker, Rekognition, Comprehend
+
+AWS Certification Path
+1. Cloud Practitioner (Foundational)
+2. Solutions Architect Associate
+3. Solutions Architect Professional
+4. Specialty certifications (Security, Machine Learning, Data Analytics, etc.)
+
+Skills Required
+- Linux/Unix administration
+- Networking concepts (TCP/IP, DNS, HTTP)
+- Scripting (Python, Bash, PowerShell)
+- Infrastructure as Code (CloudFormation, Terraform)
+- CI/CD pipelines (Jenkins, CodePipeline, GitHub Actions)
+- Containerization (Docker, Kubernetes)
+- Monitoring and logging (CloudWatch, X-Ray)
+
+Common AWS Job Roles
+- Cloud Engineer: Deploy and manage infrastructure on AWS
+- Solutions Architect: Design cloud architectures for applications
+- DevOps Engineer: Build CI/CD pipelines and automate deployments
+- Cloud Security Engineer: Implement security controls and compliance
+- Data Engineer: Build data pipelines using AWS analytics services
+- Machine Learning Engineer: Deploy ML models using SageMaker
+
+Industry Demand
+AWS skills are in high demand across all industries. Companies of all sizes use AWS. Cloud adoption continues to grow, creating numerous job opportunities for certified professionals.

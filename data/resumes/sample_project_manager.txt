@@ -1,0 +1,35 @@
+Alex Johnson
+Email: alex.johnson@email.com | Phone: (555) 456-7890
+LinkedIn: linkedin.com/in/alexjohnson
+
+PROFESSIONAL SUMMARY
+Certified Project Manager (PMP) with 8 years of experience leading cross-functional teams in software and product development. Expertise in Agile, Scrum, and SAFe methodologies. Proven track record of delivering complex projects on time and within budget.
+
+SKILLS
+- Methodologies: Agile, Scrum, Kanban, SAFe, Waterfall
+- Tools: Jira, Confluence, MS Project, Trello, Asana, Slack
+- Technical: SQL, Python (basic), Tableau, Power BI
+- Certifications: PMP, CSM, SAFe Agilist
+- Soft Skills: Team leadership, stakeholder management, risk assessment
+
+EXPERIENCE
+
+Senior Project Manager | EnterpriseSoft Corp. | Jan 2020 - Present
+- Managed portfolio of 5 concurrent software projects with $10M combined budget
+- Led Agile transformation for 3 teams (25 members), improving velocity by 40%
+- Implemented risk management framework reducing project delays by 60%
+- Facilitated PI planning sessions for 50+ stakeholders across 4 time zones
+
+Project Manager | Digital Solutions Inc. | Jun 2016 - Dec 2019
+- Delivered 12+ software projects on time with average budget variance under 5%
+- Managed client relationships and conducted regular status presentations
+- Coordinated with development, QA, and design teams across multiple locations
+
+EDUCATION
+MBA | Stanford Graduate School of Business | 2016
+B.S. in Business Administration | University of Michigan | 2012
+
+CERTIFICATIONS
+- Project Management Professional (PMP) - PMI
+- Certified ScrumMaster (CSM) - Scrum Alliance
+- SAFe 5 Agilist - Scaled Agile

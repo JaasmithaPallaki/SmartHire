@@ -1,0 +1,34 @@
+Jane Doe
+Email: jane.doe@email.com | Phone: (555) 987-6543
+GitHub: github.com/janedoe
+
+PROFESSIONAL SUMMARY
+Full Stack Software Engineer with 6 years of experience building scalable web applications. Expertise in React, Node.js, Python, and cloud-native architectures. Strong focus on clean code, testing, and CI/CD practices.
+
+SKILLS
+- Frontend: React, TypeScript, HTML/CSS, Redux, Next.js
+- Backend: Node.js, Python (Django, FastAPI), Java (Spring Boot)
+- Cloud: AWS (ECS, RDS, Lambda, CloudFront), Azure
+- DevOps: Docker, Kubernetes, Terraform, Jenkins, GitHub Actions
+- Databases: PostgreSQL, Redis, DynamoDB
+- Testing: Jest, Cypress, Pytest, Selenium
+
+EXPERIENCE
+
+Software Engineer | CloudScale Inc. | Mar 2021 - Present
+- Led development of microservices architecture serving 1M+ daily users
+- Built real-time data processing pipeline using Kafka and Python
+- Reduced deployment time by 80% through CI/CD automation with GitHub Actions
+- Mentored 3 junior engineers through code reviews and pair programming
+
+Junior Software Engineer | WebStart LLC | Aug 2018 - Feb 2021
+- Developed RESTful APIs using Node.js and Express
+- Implemented React components for customer-facing portal
+- Wrote comprehensive unit and integration tests achieving 90% coverage
+
+EDUCATION
+B.S. in Computer Science | MIT | 2018
+
+PROJECTS
+- Open Source Contributor: Contributed to React ecosystem libraries
+- Hackathon Winner: First place at TechCrunch Hackathon 2022

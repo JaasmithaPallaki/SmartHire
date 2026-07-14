@@ -1,0 +1,105 @@
+Java
+Learn the Basics
+Basic Syntax
+Data Types
+Conditionals
+Arrays
+Loops
+Variables and Scopes
+Type Casting
+Strings and Methods
+Math Operations
+Lifecycle of a Program
+Classes and Objects
+Attributes and Methods
+Access Specifiers
+Static Keyword
+Nested Classes
+Basics of OOP
+Object Oriented Programming
+Basics of OOP
+More about OOP
+Method Chaining
+Enums
+Final Keyword
+Object Lifecycle
+Abstraction
+Inheritance
+Method Overloading / Overriding
+Static vs Dynamic Binding
+Interfaces
+Encapsulation
+Record
+Packages
+Initializer Block
+Pass by Value / Pass by Reference
+Annotations
+Lambda Expressions
+Modules
+Array vs ArrayList
+Set
+Map
+Queue
+Stack
+Dequeue
+Iterator
+Collections
+Generic Collections
+Optionals
+Exception Handling
+Web Frameworks
+Spring (Spring Boot)
+Play Framework
+Quarkus
+Spring Boot is recommended
+Build Tools
+Maven
+Gradle
+Bazel
+Dependency Injection
+I/O Operations
+File Operations
+v
+Concurrency
+Threads
+Virtual Threads
+Java Memory Model
+volatile keyword
+Cryptography
+Date and Time
+Functional Programming
+Functional Composition
+High Order Functions
+Functional Interfaces
+Stream API
+Networking
+Regular Expressions
+Database Access
+Spring Data JPA
+Hibernate
+EBean
+Logging Frameworks
+Logback
+Log4j2
+SLF4J
+TinyLog
+Testing
+JDBC
+Unit Testing
+JUnit
+TestNG
+Integration Testing
+REST Assured
+JMeter
+Behavior Testing
+Cucumber-JVM
+Mocking > Mockito
+Visit Backend path and see what you missed
+Backend Roadmap
+This is Java specific roadmap and
+intentionally skips some backend topics.
+Visit Backend Roadmap
+Find the detailed version of this roadmap
+along with other similar roadmaps
+roadmap.sh
+Javalin
